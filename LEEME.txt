@@ -1,0 +1,89 @@
+OrcaQiDi Q2 - Distribucion portable de OrcaSlicer modificado
+===========================================================
+
+QUE ES
+------
+Paquete portable y listo para usar de OrcaSlicer 2.6.0-dev adaptado a la
+QIDI Q2 (agente QIDI/QidiPrinterAgent, mejoras del panel Dispositivo,
+carga/descarga de filamento guiada, opticas QIDI en el dialogo de impresion,
+luz de camara, camara automatica, controles de ejes corregidos y el plugin
+WarRig traducido al espanol).
+
+No requiere instalador. Todo el programa, la configuracion y los plugins
+estan dentro de esta carpeta.
+
+
+CONTENIDO
+---------
+- orca-slicer.exe, OrcaSlicer.dll, DLLs, resources\, python\, updater\ :
+  programa completo compilado.
+- data_dir\ : carpeta de datos portable (equivale a AppData\Roaming\OrcaSlicer
+  pero aislada dentro de esta carpeta).
+    - OrcaSlicer.conf : configuracion portable en espanol (es_ES), con el
+      agente QIDI activado y la impresora QIDI Q2 configurada.
+    - user\ : perfiles de usuario de ejemplo para QIDI Q2.
+    - orca_plugins\warrig.py\ : plugin WarRig ya instalado y traducido.
+- Iniciar OrcaQiDi Q2.bat : lanzador rapido para Windows.
+- docs\LEEME.txt : este archivo.
+- docs\parche_OrcaQiDi_Q2.patch : cambios de codigo fuente respecto a la base
+  de OrcaSlicer (formato git diff).
+- docs\commits_OrcaQiDi_Q2.txt : lista de commits incluidos.
+- docs\WarRig_warrig_en_original.py.bak : copia del plugin WarRig original en
+  ingles, por si se necesita restaurar o comparar.
+- LICENSE.txt : licencia de OrcaSlicer.
+
+
+COMO USAR
+---------
+1. Copia la carpeta completa "OrcaQiDi Q2" a tu disco (no la ejecutes desde
+   dentro de un ZIP; si se distribuye en ZIP, descomprimirla primero).
+2. Ejecuta "Iniciar OrcaQiDi Q2.bat" o directamente "orca-slicer.exe".
+3. En el primer arranque el plugin WarRig puede pedir permiso para acceder a
+   la red local y a la carpeta data_dir\user. Acepta los permisos para que
+   funcione con normalidad.
+4. La configuracion se guarda dentro de data_dir, no en AppData. Si mueves o
+   copias esta carpeta a otro PC, la configuracion y el plugin viajan con ella.
+
+
+IMPRESORA POR DEFECTO
+---------------------
+La configuracion portable viene preparada para una QIDI Q2 en:
+- Direccion: 192.168.1.128
+- Codigo de acceso: 88888888
+- Agente: Qidi / Moonraker (QidiPrinterAgent)
+
+Si tu impresora tiene otra IP o codigo de acceso:
+- En OrcaSlicer: pestana Dispositivo / preferencias de impresora, o edita la
+  conexion de la QIDI Q2.
+- En el plugin WarRig: pestana WarRig > Ajustes del plugin > Direccion de
+  impresora.
+
+El plugin WarRig necesita que la impresora tenga instalado el firmware WarRig
+para mostrar y cambiar sus opciones. En una impresora sin WarRig el plugin
+queda bloqueado y OrcaSlicer sigue funcionando normal.
+
+
+NOTAS IMPORTANTES
+-----------------
+- Modo portable: mientras exista la carpeta "data_dir" junto a orca-slicer.exe,
+  OrcaSlicer usa esa carpeta para toda su configuracion, perfiles, plugins y
+  registros. No mezcla los datos con los de una instalacion normal de OrcaSlicer.
+- El plugin WarRig comprueba actualizaciones en GitHub. Si se instala una
+  version nueva del plugin, se sustituira el archivo warrig.py y se perdera la
+  traduccion al espanol. Conserva docs\WarRig_warrig_en_original.py.bak y, si
+  actualizas, vuelve a aplicar la traduccion o desactiva la comprobacion de
+  actualizaciones en WarRig > Ajustes del plugin > Buscar actualizaciones.
+- Los archivos de registro y cache se crean dentro de data_dir\log, data_dir\cache,
+  data_dir\ota, etc. Se pueden borrar sin afectar al programa (perdiendo solo
+  historial de logs/cache).
+- La lista de impresoras incluye unicamente la QIDI Q2 (variantes de boquilla
+  0.2 / 0.4 / 0.6 / 0.8 mm); el resto de marcas y modelos han sido eliminados
+  de los perfiles integrados.
+- Esta es una compilacion modificada no oficial de OrcaSlicer. El codigo fuente
+  y el parche de cambios se incluyen en docs\; el proyecto base y su licencia
+  estan en LICENSE.txt.
+- Requisitos aconsejados: Windows 10/11 de 64 bits. En Windows 10 puede hacer
+  falta el runtime de WebView2 (en Windows 11 suele venir incluido) si se usa
+  la vista de camara/WebView.
+
+Compilacion: rama qidi-combined, commit b42f3003b8 (27/12/2026).
