@@ -7,7 +7,7 @@ Compilación modificada no oficial de **OrcaSlicer 2.6.0-dev** adaptada para la 
 El instalador está disponible en la sección **[Releases](../../releases/latest)** de este repositorio:
 
 - `OrcaQiDi_Q2_Setup.exe` (~132 MB) para Windows 10/11 de 64 bits.
-- SHA-256: `F82FD82FF3041301B996DC17034EFF6686FDB4CE72C694620B972A624EF4977D`
+- SHA-256: `71C647245481FF3B9AB98DC9BFF3CA84B499C36D700355C10B906C0E2E51771B`
 
 ## Qué incluye
 
