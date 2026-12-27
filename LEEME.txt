@@ -76,6 +76,8 @@ NOTAS IMPORTANTES
 - Los archivos de registro y cache se crean dentro de data_dir\log, data_dir\cache,
   data_dir\ota, etc. Se pueden borrar sin afectar al programa (perdiendo solo
   historial de logs/cache).
+- El paquete no incluye ninguna cuenta ni sesion iniciada de Orca Cloud ni de
+  GitHub. Arranca sin sesion y no lee credenciales guardadas en el equipo.
 - La lista de impresoras incluye unicamente la QIDI Q2 (variantes de boquilla
   0.2 / 0.4 / 0.6 / 0.8 mm); el resto de marcas y modelos han sido eliminados
   de los perfiles integrados.

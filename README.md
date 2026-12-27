@@ -7,7 +7,7 @@ Compilación modificada no oficial de **OrcaSlicer 2.6.0-dev** adaptada para la 
 El instalador está disponible en la sección **[Releases](../../releases/latest)** de este repositorio:
 
 - `OrcaQiDi_Q2_Setup.exe` (~132 MB) para Windows 10/11 de 64 bits.
-- SHA-256: `F9E06FA2B2E1846DF172A997DB3594AEE5975B6BF2FC86D3276F688D33CB680F`
+- SHA-256: `F82FD82FF3041301B996DC17034EFF6686FDB4CE72C694620B972A624EF4977D`
 
 ## Qué incluye
 
@@ -33,6 +33,7 @@ El instalador está disponible en la sección **[Releases](../../releases/latest
 
 ## Notas
 
+- El paquete no incluye ninguna cuenta ni sesi?n iniciada de Orca Cloud ni de GitHub. Arranca sin sesi?n y no lee credenciales guardadas en el equipo.
 - El plugin WarRig requiere que la impresora tenga instalado el firmware WarRig; en una impresora sin WarRig el plugin queda bloqueado y OrcaSlicer funciona con normalidad.
 - Si se actualiza el plugin WarRig desde GitHub se sustituirá el archivo traducido y se perderá la traducción al español.
 - Es una compilación modificada no oficial, sin relación con QIDI o el proyecto OrcaSlicer.
