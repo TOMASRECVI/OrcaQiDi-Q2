@@ -6,7 +6,7 @@ QUE ES
 Paquete portable y listo para usar de OrcaSlicer 2.6.0-dev adaptado a la
 QIDI Q2 (agente QIDI/QidiPrinterAgent, mejoras del panel Dispositivo,
 carga/descarga de filamento guiada, opticas QIDI en el dialogo de impresion,
-luz de camara, camara automatica, controles de ejes corregidos y el plugin
+luz de camara, camara automatica, controles de ejes corregidos (titulo "Control QIDI Q2") y el plugin
 WarRig traducido al espanol).
 
 No requiere instalador. Todo el programa, la configuracion y los plugins
