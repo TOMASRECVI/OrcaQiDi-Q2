@@ -7,7 +7,7 @@ Compilación modificada no oficial de **OrcaSlicer 2.6.0-dev** adaptada para la 
 El instalador está disponible en la sección **[Releases](../../releases/latest)** de este repositorio:
 
 - `OrcaQiDi_Q2_Setup.exe` (~132 MB) para Windows 10/11 de 64 bits.
-- SHA-256: `E6BAA3AC49B290E2FA4A3F29B715BA0611599BAF73F52729EA565420BBE5B585`
+- SHA-256: `1EB8127336F7CD48AA48C254B215997B73887BEA1A24143CD8669EB359B8DAB6`
 
 ## Qué incluye
 
@@ -17,6 +17,7 @@ El instalador está disponible en la sección **[Releases](../../releases/latest
   - Opciones QIDI en el diálogo de impresión (Timelapse, Nivelado automático, Polar Cooler).
   - Luz de cámara y controles de ejes XY/Z/E corregidos; antes de mover sin Home muestra un aviso para hacer Home.
   - Si arranca sin conexión, temperaturas y estado se actualizan en cuanto conecta con la impresora.
+  - Ajustes de cámara en el botón de configuración de la vista Cámara: brillo, contraste, saturación, fotogramas (1-15 FPS), rotación, espejo horizontal/vertical y restablecer.
   - Pantalla de inicio con imagen de la QIDI Q2 y el texto "QIDI Q2".
 - Lista de impresoras limitada únicamente a **QIDI Q2** (boquillas 0.2 / 0.4 / 0.6 / 0.8 mm).
 - Plugin **WarRig v1.8.6** instalado y traducido al español.
