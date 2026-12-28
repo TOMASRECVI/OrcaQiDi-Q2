@@ -6,7 +6,7 @@ QUE ES
 Paquete portable y listo para usar de OrcaSlicer 2.6.0-dev adaptado a la
 QIDI Q2 (agente QIDI/QidiPrinterAgent, mejoras del panel Dispositivo,
 carga/descarga de filamento guiada, opticas QIDI en el dialogo de impresion,
-luz de camara, camara automatica, controles de ejes corregidos (titulo "Control QIDI Q2") y el plugin
+luz de camara, camara automatica, controles de ejes corregidos (titulo "Control QIDI Q2", aviso de Home antes de mover) y el plugin
 WarRig traducido al espanol).
 
 No requiere instalador. Todo el programa, la configuracion y los plugins
@@ -76,6 +76,10 @@ NOTAS IMPORTANTES
 - Los archivos de registro y cache se crean dentro de data_dir\log, data_dir\cache,
   data_dir\ota, etc. Se pueden borrar sin afectar al programa (perdiendo solo
   historial de logs/cache).
+- Antes de mover los ejes por primera vez es necesario hacer Home: si no se ha
+  hecho, aparece un aviso con el boton "Ir al Inicio".
+- Si el programa arranca sin conexion con la impresora, las temperaturas y el
+  estado se actualizan automaticamente en cuanto se recupera la conexion.
 - El paquete no incluye ninguna cuenta ni sesion iniciada de Orca Cloud ni de
   GitHub. Arranca sin sesion y no lee credenciales guardadas en el equipo.
 - La lista de impresoras incluye unicamente la QIDI Q2 (variantes de boquilla
