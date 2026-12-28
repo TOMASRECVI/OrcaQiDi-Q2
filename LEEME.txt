@@ -80,10 +80,11 @@ NOTAS IMPORTANTES
   hecho, aparece un aviso con el boton "Ir al Inicio".
 - Si el programa arranca sin conexion con la impresora, las temperaturas y el
   estado se actualizan automaticamente en cuanto se recupera la conexion.
-- Controles de cámara en la pestana Dispositivo (boton de ajustes): Brillo,
-  Contraste, Saturacion, Fotogramas (1-15 FPS), Rotacion, Espejo horizontal y
-  vertical, y boton Restablecer. Los ajustes de imagen se aplican en el propio
-  OrcaSlicer y se guardan dentro de data_dir.
+- Controles de camara en la pestana Dispositivo (boton de ajustes): ventana
+  flotante movible con boton Cerrar y controles de Brillo, Contraste,
+  Saturacion, Fotogramas (1-15 FPS), Rotacion, Espejo horizontal y vertical,
+  y boton Restablecer. Los ajustes de imagen se aplican en el propio OrcaSlicer
+  y se guardan dentro de data_dir.
 - El paquete no incluye ninguna cuenta ni sesion iniciada de Orca Cloud ni de
   GitHub. Arranca sin sesion y no lee credenciales guardadas en el equipo.
 - La lista de impresoras incluye unicamente la QIDI Q2 (variantes de boquilla
